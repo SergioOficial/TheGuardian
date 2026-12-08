@@ -1,0 +1,850 @@
+{
+  "version": 2,
+  "levels": [
+    {
+      "id": 1,
+      "title": "Conoce al Guardián",
+      "subtitle": "El despertar de Zerath",
+      "location": "Santuario olvidado",
+      "story": "La lluvia golpea las piedras de un santuario abandonado. Encuentras una carta negra cubierta de símbolos dorados. Al tocarla, una llamarada azul ilumina la cámara. De ella emerge Zerath, un dragón oscuro de cuernos dorados. —He esperado mucho tiempo, portador. Siete sellos mantienen encerrado al Rey del Vacío.",
+      "objective": "Conocer a Zerath y aceptar el vínculo.",
+      "choices": [
+        "Acercarme a Zerath",
+        "Escuchar su advertencia"
+      ],
+      "completion": "Zerath reconoce tu valor y acepta acompañarte."
+    },
+    {
+      "id": 2,
+      "title": "El bosque de las almas",
+      "subtitle": "El Lobo de espinas",
+      "location": "Bosque de las almas",
+      "story": "Zerath te guía hasta un bosque donde las hojas brillan con luz azul. Entre los árboles aparece un Lobo de espinas, con los ojos encendidos en rojo. —No está atacando por maldad —advierte Zerath—. Protege algo que hay más adelante.",
+      "objective": "Enfrentar al Lobo de espinas y decidir si merece tu confianza.",
+      "choices": [
+        "Enfrentar al Lobo de espinas",
+        "Observarlo antes de actuar"
+      ],
+      "completion": "El bosque reconoce tu presencia. Un sendero antiguo se abre entre las raíces."
+    },
+    {
+      "id": 3,
+      "title": "Las ruinas del primer sello",
+      "subtitle": "El fragmento azul",
+      "location": "Ruinas antiguas",
+      "story": "Llegas a unas ruinas circulares. En el centro flota un fragmento de cristal azul. Las columnas están cubiertas de inscripciones sobre los siete guardianes. Una voz resuena: —Portador del Abismo, el Rey del Vacío ya conoce tu nombre.",
+      "objective": "Obtener el primer fragmento y descubrir el mensaje de las ruinas.",
+      "choices": [
+        "Tomar el fragmento",
+        "Examinar las inscripciones"
+      ],
+      "completion": "El primer sello despierta. Una figura encapuchada observa desde una torre lejana."
+    },
+    {
+      "id": 4,
+      "title": "La prueba de Bosque de las almas",
+      "subtitle": "la raíz que late · etapa 4",
+      "location": "Bosque de las almas",
+      "story": "Capítulo 1 · Nivel 4. una luz verde palpita bajo las raíces y Zerath reconoce el símbolo de un guardián antiguo. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Bosque de las almas, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Bosque de las almas. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 5,
+      "title": "El sello de Bosque de las almas",
+      "subtitle": "la raíz que late · etapa 5",
+      "location": "Bosque de las almas",
+      "story": "Capítulo 1 · Nivel 5. una luz verde palpita bajo las raíces y Zerath reconoce el símbolo de un guardián antiguo. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Bosque de las almas, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Bosque de las almas. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 6,
+      "title": "La senda de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 1",
+      "location": "Ruinas del primer sello",
+      "story": "Capítulo 2 · Nivel 6. las columnas responden a tus pasos y una voz repite el nombre del primer sello. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Ruinas del primer sello. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 7,
+      "title": "El encuentro de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 2",
+      "location": "Ruinas del primer sello",
+      "story": "Capítulo 2 · Nivel 7. las columnas responden a tus pasos y una voz repite el nombre del primer sello. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Ruinas del primer sello. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 8,
+      "title": "El secreto de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 3",
+      "location": "Ruinas del primer sello",
+      "story": "Capítulo 2 · Nivel 8. las columnas responden a tus pasos y una voz repite el nombre del primer sello. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Ruinas del primer sello. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 9,
+      "title": "La prueba de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 4",
+      "location": "Ruinas del primer sello",
+      "story": "Capítulo 2 · Nivel 9. las columnas responden a tus pasos y una voz repite el nombre del primer sello. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Ruinas del primer sello. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 10,
+      "title": "El sello de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 5",
+      "location": "Ruinas del primer sello",
+      "story": "Capítulo 2 · Nivel 10. las columnas responden a tus pasos y una voz repite el nombre del primer sello. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Ruinas del primer sello. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 11,
+      "title": "La senda de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 1",
+      "location": "Lago de Aqualuz",
+      "story": "Capítulo 3 · Nivel 11. el agua se eleva en espirales y una criatura luminosa pide ayuda desde el fondo. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Lago de Aqualuz. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 12,
+      "title": "El encuentro de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 2",
+      "location": "Lago de Aqualuz",
+      "story": "Capítulo 3 · Nivel 12. el agua se eleva en espirales y una criatura luminosa pide ayuda desde el fondo. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Lago de Aqualuz. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 13,
+      "title": "El secreto de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 3",
+      "location": "Lago de Aqualuz",
+      "story": "Capítulo 3 · Nivel 13. el agua se eleva en espirales y una criatura luminosa pide ayuda desde el fondo. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Lago de Aqualuz. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 14,
+      "title": "La prueba de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 4",
+      "location": "Lago de Aqualuz",
+      "story": "Capítulo 3 · Nivel 14. el agua se eleva en espirales y una criatura luminosa pide ayuda desde el fondo. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Lago de Aqualuz. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 15,
+      "title": "El sello de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 5",
+      "location": "Lago de Aqualuz",
+      "story": "Capítulo 3 · Nivel 15. el agua se eleva en espirales y una criatura luminosa pide ayuda desde el fondo. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Lago de Aqualuz. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 16,
+      "title": "La senda de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 1",
+      "location": "Cumbres del norte",
+      "story": "Capítulo 4 · Nivel 16. una ventisca cubre el camino y huellas enormes rodean un santuario congelado. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Cumbres del norte. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 17,
+      "title": "El encuentro de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 2",
+      "location": "Cumbres del norte",
+      "story": "Capítulo 4 · Nivel 17. una ventisca cubre el camino y huellas enormes rodean un santuario congelado. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Cumbres del norte. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 18,
+      "title": "El secreto de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 3",
+      "location": "Cumbres del norte",
+      "story": "Capítulo 4 · Nivel 18. una ventisca cubre el camino y huellas enormes rodean un santuario congelado. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Cumbres del norte. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 19,
+      "title": "La prueba de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 4",
+      "location": "Cumbres del norte",
+      "story": "Capítulo 4 · Nivel 19. una ventisca cubre el camino y huellas enormes rodean un santuario congelado. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Cumbres del norte. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 20,
+      "title": "El sello de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 5",
+      "location": "Cumbres del norte",
+      "story": "Capítulo 4 · Nivel 20. una ventisca cubre el camino y huellas enormes rodean un santuario congelado. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Cumbres del norte. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 21,
+      "title": "La senda de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 1",
+      "location": "Desierto de cristal",
+      "story": "Capítulo 5 · Nivel 21. los cristales reflejan recuerdos que todavía no has vivido. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Desierto de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 22,
+      "title": "El encuentro de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 2",
+      "location": "Desierto de cristal",
+      "story": "Capítulo 5 · Nivel 22. los cristales reflejan recuerdos que todavía no has vivido. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Desierto de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 23,
+      "title": "El secreto de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 3",
+      "location": "Desierto de cristal",
+      "story": "Capítulo 5 · Nivel 23. los cristales reflejan recuerdos que todavía no has vivido. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Desierto de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 24,
+      "title": "La prueba de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 4",
+      "location": "Desierto de cristal",
+      "story": "Capítulo 5 · Nivel 24. los cristales reflejan recuerdos que todavía no has vivido. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Desierto de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 25,
+      "title": "El sello de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 5",
+      "location": "Desierto de cristal",
+      "story": "Capítulo 5 · Nivel 25. los cristales reflejan recuerdos que todavía no has vivido. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Desierto de cristal. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 26,
+      "title": "La senda de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 1",
+      "location": "Ciudad sumergida",
+      "story": "Capítulo 6 · Nivel 26. campanas hundidas suenan bajo el agua y despiertan a los centinelas. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Ciudad sumergida. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 27,
+      "title": "El encuentro de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 2",
+      "location": "Ciudad sumergida",
+      "story": "Capítulo 6 · Nivel 27. campanas hundidas suenan bajo el agua y despiertan a los centinelas. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Ciudad sumergida. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 28,
+      "title": "El secreto de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 3",
+      "location": "Ciudad sumergida",
+      "story": "Capítulo 6 · Nivel 28. campanas hundidas suenan bajo el agua y despiertan a los centinelas. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Ciudad sumergida. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 29,
+      "title": "La prueba de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 4",
+      "location": "Ciudad sumergida",
+      "story": "Capítulo 6 · Nivel 29. campanas hundidas suenan bajo el agua y despiertan a los centinelas. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Ciudad sumergida. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 30,
+      "title": "El sello de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 5",
+      "location": "Ciudad sumergida",
+      "story": "Capítulo 6 · Nivel 30. campanas hundidas suenan bajo el agua y despiertan a los centinelas. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Ciudad sumergida. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 31,
+      "title": "La senda de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 1",
+      "location": "Volcán carmesí",
+      "story": "Capítulo 7 · Nivel 31. ríos de lava rodean una forja construida para sellar criaturas antiguas. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Volcán carmesí. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 32,
+      "title": "El encuentro de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 2",
+      "location": "Volcán carmesí",
+      "story": "Capítulo 7 · Nivel 32. ríos de lava rodean una forja construida para sellar criaturas antiguas. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Volcán carmesí. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 33,
+      "title": "El secreto de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 3",
+      "location": "Volcán carmesí",
+      "story": "Capítulo 7 · Nivel 33. ríos de lava rodean una forja construida para sellar criaturas antiguas. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Volcán carmesí. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 34,
+      "title": "La prueba de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 4",
+      "location": "Volcán carmesí",
+      "story": "Capítulo 7 · Nivel 34. ríos de lava rodean una forja construida para sellar criaturas antiguas. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Volcán carmesí. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 35,
+      "title": "El sello de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 5",
+      "location": "Volcán carmesí",
+      "story": "Capítulo 7 · Nivel 35. ríos de lava rodean una forja construida para sellar criaturas antiguas. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Volcán carmesí. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 36,
+      "title": "La senda de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 1",
+      "location": "Pantano de los susurros",
+      "story": "Capítulo 8 · Nivel 36. la niebla pronuncia voces conocidas e intenta separarte de Zerath. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Pantano de los susurros. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 37,
+      "title": "El encuentro de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 2",
+      "location": "Pantano de los susurros",
+      "story": "Capítulo 8 · Nivel 37. la niebla pronuncia voces conocidas e intenta separarte de Zerath. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Pantano de los susurros. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 38,
+      "title": "El secreto de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 3",
+      "location": "Pantano de los susurros",
+      "story": "Capítulo 8 · Nivel 38. la niebla pronuncia voces conocidas e intenta separarte de Zerath. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Pantano de los susurros. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 39,
+      "title": "La prueba de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 4",
+      "location": "Pantano de los susurros",
+      "story": "Capítulo 8 · Nivel 39. la niebla pronuncia voces conocidas e intenta separarte de Zerath. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Pantano de los susurros. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 40,
+      "title": "El sello de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 5",
+      "location": "Pantano de los susurros",
+      "story": "Capítulo 8 · Nivel 40. la niebla pronuncia voces conocidas e intenta separarte de Zerath. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Pantano de los susurros. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 41,
+      "title": "La senda de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 1",
+      "location": "Bosque de cristal",
+      "story": "Capítulo 9 · Nivel 41. árboles transparentes muestran versiones distintas del mismo camino. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Bosque de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 42,
+      "title": "El encuentro de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 2",
+      "location": "Bosque de cristal",
+      "story": "Capítulo 9 · Nivel 42. árboles transparentes muestran versiones distintas del mismo camino. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Bosque de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 43,
+      "title": "El secreto de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 3",
+      "location": "Bosque de cristal",
+      "story": "Capítulo 9 · Nivel 43. árboles transparentes muestran versiones distintas del mismo camino. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Bosque de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 44,
+      "title": "La prueba de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 4",
+      "location": "Bosque de cristal",
+      "story": "Capítulo 9 · Nivel 44. árboles transparentes muestran versiones distintas del mismo camino. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Bosque de cristal. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 45,
+      "title": "El sello de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 5",
+      "location": "Bosque de cristal",
+      "story": "Capítulo 9 · Nivel 45. árboles transparentes muestran versiones distintas del mismo camino. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Bosque de cristal. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 46,
+      "title": "La senda de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 1",
+      "location": "Fortaleza celeste",
+      "story": "Capítulo 10 · Nivel 46. una fortaleza flota sobre las nubes y sus guardianes confunden tu llegada con una invasión. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Fortaleza celeste. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 47,
+      "title": "El encuentro de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 2",
+      "location": "Fortaleza celeste",
+      "story": "Capítulo 10 · Nivel 47. una fortaleza flota sobre las nubes y sus guardianes confunden tu llegada con una invasión. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Fortaleza celeste. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 48,
+      "title": "El secreto de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 3",
+      "location": "Fortaleza celeste",
+      "story": "Capítulo 10 · Nivel 48. una fortaleza flota sobre las nubes y sus guardianes confunden tu llegada con una invasión. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Fortaleza celeste. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 49,
+      "title": "La prueba de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 4",
+      "location": "Fortaleza celeste",
+      "story": "Capítulo 10 · Nivel 49. una fortaleza flota sobre las nubes y sus guardianes confunden tu llegada con una invasión. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Fortaleza celeste. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 50,
+      "title": "El sello de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 5",
+      "location": "Fortaleza celeste",
+      "story": "Capítulo 10 · Nivel 50. una fortaleza flota sobre las nubes y sus guardianes confunden tu llegada con una invasión. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Fortaleza celeste. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 51,
+      "title": "La senda de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 1",
+      "location": "Reino de las sombras",
+      "story": "Capítulo 11 · Nivel 51. las sombras se desprenden de las paredes y avanzan contra su propio origen. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Reino de las sombras. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 52,
+      "title": "El encuentro de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 2",
+      "location": "Reino de las sombras",
+      "story": "Capítulo 11 · Nivel 52. las sombras se desprenden de las paredes y avanzan contra su propio origen. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Reino de las sombras. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 53,
+      "title": "El secreto de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 3",
+      "location": "Reino de las sombras",
+      "story": "Capítulo 11 · Nivel 53. las sombras se desprenden de las paredes y avanzan contra su propio origen. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Reino de las sombras. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 54,
+      "title": "La prueba de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 4",
+      "location": "Reino de las sombras",
+      "story": "Capítulo 11 · Nivel 54. las sombras se desprenden de las paredes y avanzan contra su propio origen. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Reino de las sombras. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 55,
+      "title": "El sello de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 5",
+      "location": "Reino de las sombras",
+      "story": "Capítulo 11 · Nivel 55. las sombras se desprenden de las paredes y avanzan contra su propio origen. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Reino de las sombras. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 56,
+      "title": "La senda de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 1",
+      "location": "Santuarios antiguos",
+      "story": "Capítulo 12 · Nivel 56. los fragmentos reunidos forman un mapa que señala siete pruebas finales. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Santuarios antiguos. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 57,
+      "title": "El encuentro de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 2",
+      "location": "Santuarios antiguos",
+      "story": "Capítulo 12 · Nivel 57. los fragmentos reunidos forman un mapa que señala siete pruebas finales. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Santuarios antiguos. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 58,
+      "title": "El secreto de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 3",
+      "location": "Santuarios antiguos",
+      "story": "Capítulo 12 · Nivel 58. los fragmentos reunidos forman un mapa que señala siete pruebas finales. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Santuarios antiguos. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 59,
+      "title": "La prueba de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 4",
+      "location": "Santuarios antiguos",
+      "story": "Capítulo 12 · Nivel 59. los fragmentos reunidos forman un mapa que señala siete pruebas finales. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Santuarios antiguos. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 60,
+      "title": "El sello de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 5",
+      "location": "Santuarios antiguos",
+      "story": "Capítulo 12 · Nivel 60. los fragmentos reunidos forman un mapa que señala siete pruebas finales. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Santuarios antiguos. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    },
+    {
+      "id": 61,
+      "title": "La senda de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 1",
+      "location": "Abismo del Vacío",
+      "story": "Capítulo 13 · Nivel 61. el Rey del Vacío abre los ojos y el destino de los guardianes queda en tus manos. Sigues las marcas que dejó el guardián anterior. Al final del camino encuentras un altar cubierto de polvo. Zerath detecta una energía que no pertenece a este mundo. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 1 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Inspeccionar el altar",
+        "Seguir las huellas"
+      ],
+      "completion": "Has superado La senda de Abismo del Vacío. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 62,
+      "title": "El encuentro de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 2",
+      "location": "Abismo del Vacío",
+      "story": "Capítulo 13 · Nivel 62. el Rey del Vacío abre los ojos y el destino de los guardianes queda en tus manos. Una criatura herida aparece entre las rocas. No ataca, pero protege una pequeña piedra brillante. Zerath te pide que decidas con cuidado. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 2 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Acercarte lentamente",
+        "Prepararte por si ataca"
+      ],
+      "completion": "Has superado El encuentro de Abismo del Vacío. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 63,
+      "title": "El secreto de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 3",
+      "location": "Abismo del Vacío",
+      "story": "Capítulo 13 · Nivel 63. el Rey del Vacío abre los ojos y el destino de los guardianes queda en tus manos. Los símbolos del lugar comienzan a iluminarse. Una figura aparece en el reflejo y señala una ruta que no figura en el mapa. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 3 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Descifrar los símbolos",
+        "Seguir la ruta marcada"
+      ],
+      "completion": "Has superado El secreto de Abismo del Vacío. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 64,
+      "title": "La prueba de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 4",
+      "location": "Abismo del Vacío",
+      "story": "Capítulo 13 · Nivel 64. el Rey del Vacío abre los ojos y el destino de los guardianes queda en tus manos. El suelo tiembla. Dos enemigos bloquean la salida mientras una presencia más poderosa observa desde lejos. Zerath se coloca a tu lado. —No confundas fuerza con valor. Este lugar guarda una respuesta y debemos encontrarla antes de que la oscuridad la alcance.",
+      "objective": "Superar la etapa 4 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Proteger a Zerath",
+        "Buscar una posición segura"
+      ],
+      "completion": "Has superado La prueba de Abismo del Vacío. Una pista nueva aparece en el mapa. La aventura continúa."
+    },
+    {
+      "id": 65,
+      "title": "El sello de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 5",
+      "location": "Abismo del Vacío",
+      "story": "Capítulo 13 · Nivel 65. el Rey del Vacío abre los ojos y el destino de los guardianes queda en tus manos. Encuentras un fragmento del sello, pero está custodiado por una criatura que parece conocer a Zerath. El fragmento vibra al acercarlo a Zerath. El dragón comprende que cada victoria está reconstruyendo una parte del sello y que alguien intenta llegar antes que vosotros.",
+      "objective": "Superar la etapa 5 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "choices": [
+        "Pedirle que explique lo ocurrido",
+        "Desafiar al guardián"
+      ],
+      "completion": "Has superado El sello de Abismo del Vacío. El sello de esta región queda restaurado y una nueva ruta se abre ante ti."
+    }
+  ]
+}
