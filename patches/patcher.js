@@ -55,7 +55,7 @@ async function check(manual){
    }
    const allPacks=[...(old.patches||[]),...packs];
    allPacks.forEach(applyPatch);
-   const latest=Number(manifest.latestVersion||manifest.version||0);
+   const latest=Number(manifest.latestVersion??manifest.version??0);
    saveCache({version:latest,applied:Array.from(applied),manifest,patches:allPacks,updatedAt:new Date().toISOString()});
    localStorage.setItem(VERSION_KEY,String(latest));
    setStatus(pending.length?'Actualización instalada: '+pending.length+' parche(s). Versión '+latest+'.':'El juego está actualizado · versión '+latest+'.');
