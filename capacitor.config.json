@@ -1,0 +1,6 @@
+{
+  "appId": "com.sergiodev.theguardian",
+  "appName": "The Guardian",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
