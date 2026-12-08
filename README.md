@@ -2,7 +2,7 @@
 
 **The Guardian** es una aventura RPG de fantasía en la que acompañas a Sergio y a Zerath, el Guardián del Abismo, en una misión para encontrar los siete Sellos Guardianes y detener el despertar del Rey del Vacío.
 
-Explora lugares misteriosos, descubre criaturas, toma decisiones y enfréntate a enemigos en combates por turnos. La campaña recibe nuevos capítulos desde internet, y la música del juego funciona sin conexión.
+Explora lugares misteriosos, descubre criaturas, toma decisiones y enfréntate a enemigos en combates por turnos. Incluye una campaña de 65 niveles, guardianes ilustrados con sprites pixel art y música ambiental y de combate que funciona sin conexión. La campaña se descarga una vez y queda guardada en el dispositivo.
 
 ## Descargar
 
@@ -14,4 +14,5 @@ Descarga directa para Android.
 
 - **Creación del proyecto:** SergioOficial.
 - **Historia y universo:** The Guardian — Monstruos Guardianes.
-- **Personajes y criaturas:** creación original del proyecto.
+- **Personajes y universo:** The Guardian — Monstruos Guardianes.
+- **Sprites de monstruos:** 64 Tiny Pixelart Monsters, por JedimeisterX (Pixel-Deck). Se usan 10 sprites seleccionados bajo la licencia Free for Commercial Use. [Ver recurso](https://pixel-deck.com/game-assets/64-tiny-pixelart-monsters-haQkQ3tCu_YFlh).
