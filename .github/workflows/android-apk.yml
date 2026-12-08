@@ -29,7 +29,7 @@ jobs:
           curl --fail --location --retry 3 --retry-delay 2 --connect-timeout 20 --max-time 120 "https://pixel-deck.com/download/haQkQ3tCu_YFlh" -o /tmp/pixeldeck-monsters.zip
           mkdir -p /tmp/pixeldeck-monsters
           unzip -q /tmp/pixeldeck-monsters.zip -d /tmp/pixeldeck-monsters
-          mapfile -t sprites < <(find /tmp/pixeldeck-monsters -type f -iname '*.png' | sort | head -n 64)
+          mapfile -t sprites < <(find /tmp/pixeldeck-monsters -type f -iname '*.png' | sort | head -n 10)
           test "${#sprites[@]}" -ge 10
           for i in "${!sprites[@]}"; do printf -v name "guardian-%02d.png" "$((i+1))"; cp "${sprites[$i]}" "public/assets/guardians/$name"; done
           cat > public/assets/guardians/CREDITS.txt <<'EOF'
