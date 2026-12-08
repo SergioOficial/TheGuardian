@@ -64,6 +64,25 @@ jobs:
           pwa.alpha_composite(contain(dragon.copy(), 512, 0.76))
           Path("public/assets/dragon-icon-512.png").parent.mkdir(parents=True, exist_ok=True)
           pwa.save("public/assets/dragon-icon-512.png")
+          PY
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install dependencies
+        run: npm install
+      - name: Build web app
+        run: npm run build
+      - name: Add Android platform
+        run: npx cap add android
+      - name: Apply dragon launcher icon to Android
+        run: |
+          python3 - <<'PY'
           # Android legacy launcher icons and adaptive foregrounds.
           res = Path("android/app/src/main/res")
           densities = {"mdpi": (48,108), "hdpi": (72,162), "xhdpi": (96,216), "xxhdpi": (144,324), "xxxhdpi": (192,432)}
@@ -90,22 +109,8 @@ jobs:
           '''
           (adaptive_dir / "ic_launcher.xml").write_text(adaptive_xml)
           (adaptive_dir / "ic_launcher_round.xml").write_text(adaptive_xml)
+
           PY
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Setup Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '21'
-      - name: Install dependencies
-        run: npm install
-      - name: Build web app
-        run: npm run build
-      - name: Add Android platform
-        run: npx cap add android
       - name: Sync Capacitor
         run: npx cap sync android
       - name: Build debug APK
