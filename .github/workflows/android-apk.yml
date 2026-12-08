@@ -11,6 +11,7 @@ on:
       - 'capacitor.config.json'
       - 'manifest.webmanifest'
       - 'sw.js'
+      - 'patches/patcher.js'
       - '.github/workflows/android-apk.yml'
       - '.github/workflows/release.yml'
 
