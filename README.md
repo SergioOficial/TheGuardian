@@ -46,3 +46,43 @@ También hay un flujo de GitHub Actions que compila y publica la APK como artefa
 ## Estado
 
 Primera versión jugable en desarrollo. La historia y las funciones se ampliarán por capítulos. No es todavía una versión final.
+
+
+## Campaña con niveles descargables
+
+El juego consulta `levels/manifest.json` en GitHub al abrir la pestaña **Campaña** y cuando se pulsa **Buscar nuevos niveles**. Los capítulos se descargan por separado y se guardan en el dispositivo para poder abrirlos sin conexión. La APK no necesita actualizarse para recibir capítulos escritos con este formato.
+
+### Publicar un nivel nuevo
+
+1. Crea un archivo JSON dentro de `levels/`, por ejemplo `levels/level-05.json`.
+2. Usa esta estructura:
+
+```json
+{
+  "id": 5,
+  "title": "Título del nivel",
+  "subtitle": "Subtítulo",
+  "location": "Lugar",
+  "story": "Texto de la historia",
+  "objective": "Objetivo del jugador",
+  "choices": ["Primera decisión", "Segunda decisión"],
+  "completion": "Texto al completar el nivel"
+}
+```
+
+3. Añade una entrada al arreglo `levels` de `levels/manifest.json`:
+
+```json
+{
+  "id": 5,
+  "title": "Título del nivel",
+  "subtitle": "Subtítulo",
+  "description": "Descripción breve",
+  "file": "levels/level-05.json",
+  "status": "available"
+}
+```
+
+4. Haz commit de ambos archivos en `main`. Cuando los jugadores tengan internet y actualicen el catálogo, el nivel aparecerá sin reinstalar la APK.
+
+Para anunciar contenido futuro, agrega una entrada con `"status": "development"` y `"file": null`. El juego la mostrará como **En desarrollo**. Los niveles disponibles se desbloquean en orden al completar el anterior.
