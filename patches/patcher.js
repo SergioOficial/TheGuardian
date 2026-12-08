@@ -53,9 +53,10 @@ async function check(manual){
     if(Number(pack.version)!==Number(entry.version))throw new Error('La versión del paquete no coincide.');
     packs.push(pack);applied.add(Number(entry.version));
    }
-   packs.forEach(applyPatch);
+   const allPacks=[...(old.patches||[]),...packs];
+   allPacks.forEach(applyPatch);
    const latest=Number(manifest.latestVersion||manifest.version||0);
-   saveCache({version:latest,applied:Array.from(applied),manifest,updatedAt:new Date().toISOString()});
+   saveCache({version:latest,applied:Array.from(applied),manifest,patches:allPacks,updatedAt:new Date().toISOString()});
    localStorage.setItem(VERSION_KEY,String(latest));
    setStatus(pending.length?'Actualización instalada: '+pending.length+' parche(s). Versión '+latest+'.':'El juego está actualizado · versión '+latest+'.');
    if(pending.length&&typeof toast==='function')toast('Parches instalados correctamente.');
