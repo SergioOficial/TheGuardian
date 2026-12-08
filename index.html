@@ -7,10 +7,10 @@
 <link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{color-scheme:dark;--bg:#0b0e1b;--panel:#171c32;--panel2:#202743;--gold:#f4c96b;--cyan:#73d9e8;--muted:#aab3ca;--red:#ef777c;--green:#7bd7a4}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#29345b 0,#10152a 42%,var(--bg) 78%);color:#f4f5fb;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}button{font:inherit;color:inherit;border:1px solid #424d70;background:linear-gradient(180deg,#303b61,#202944);border-radius:12px;padding:11px 15px;cursor:pointer}button:active{transform:scale(.98)}button:disabled{opacity:.4}.app{max-width:960px;margin:auto;padding:14px 14px 90px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 2px 14px}.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:19px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:3px}.stats{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.pill{background:#202944;border:1px solid #3b476b;border-radius:99px;padding:6px 10px;font-size:12px}.hero{border:1px solid #53618a;border-radius:20px;overflow:hidden;background:linear-gradient(115deg,#151a30,#202a49);position:relative;min-height:180px;display:flex;align-items:end;padding:22px;margin-bottom:14px}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 35%,#e2a64b55,transparent 18%),radial-gradient(ellipse at 80% 100%,#4f9ed855,transparent 45%);pointer-events:none}.hero>*{position:relative}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(27px,6vw,46px);line-height:1.05;margin:6px 0}.hero p{color:#c5cce0;max-width:570px;margin:8px 0 0}.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.panel{background:linear-gradient(145deg,#1b223b,#141a2e);border:1px solid #303c60;border-radius:17px;padding:16px;margin-bottom:14px;box-shadow:0 12px 35px #0002}.panel h2{font-size:17px;margin:0 0 12px;color:var(--gold)}.story{font-size:15px;color:#e0e5f3;white-space:pre-line}.choices{display:grid;gap:8px;margin-top:14px}.choices button{text-align:left}.choice-no{color:var(--gold);font-weight:800;margin-right:8px}.monster{display:flex;gap:13px;align-items:center}.avatar{width:92px;height:92px;border-radius:16px;display:grid;place-items:center;font-size:50px;background:radial-gradient(circle,#4b4776,#222744 65%,#171c32);border:1px solid #59628a;flex-shrink:0}.bar{height:9px;background:#353d56;border-radius:99px;overflow:hidden;margin:5px 0 10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#58c993,#a6e88d);border-radius:99px}.muted{color:var(--muted);font-size:12px}.tabs{position:fixed;bottom:0;left:0;right:0;background:#0e1325ed;backdrop-filter:blur(14px);border-top:1px solid #303a5c;display:flex;justify-content:center;gap:5px;padding:9px max(8px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom));z-index:5}.tabs button{flex:1;max-width:150px;padding:9px 4px;background:transparent;border-color:transparent;font-size:12px}.tabs button.active{background:#283454;border-color:#53618a;color:var(--gold)}.hidden{display:none!important}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.card{border:1px solid #3b476b;border-radius:14px;padding:12px;background:#202743}.card .emoji{font-size:34px}.card strong{display:block}.battle{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}.battle .avatar{margin:auto;width:110px;height:110px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.notice{padding:10px;border-left:3px solid var(--gold);background:#2b2c3e;border-radius:8px;color:#e7dfc8;font-size:13px}.toast{position:fixed;top:15px;left:50%;transform:translateX(-50%);background:#263555;border:1px solid #687ba7;padding:10px 16px;border-radius:12px;z-index:10;box-shadow:0 8px 30px #0008}.smallbtn{padding:7px 10px;font-size:12px}.divider{height:1px;background:#303a5a;margin:12px 0}.campaign-list{display:grid;gap:10px}.level-card{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:linear-gradient(120deg,#202b49,#171e34);border-color:#46577e}.level-number{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#343e61;color:var(--gold);font-weight:900;font-size:18px;flex-shrink:0}.level-card small{display:block;color:var(--muted);font-size:12px}.level-state{margin-left:auto;font-size:11px;color:var(--green);white-space:nowrap}.level-detail{margin-top:14px;padding:15px;border:1px solid #52618a;border-radius:14px;background:#10172b}.level-detail h3{margin:4px 0 8px;color:var(--gold)}.level-detail p{white-space:pre-line;color:#e0e5f3}.level-actions{display:flex;gap:8px;flex-wrap:wrap}.campaign-status{font-size:12px;color:var(--cyan);margin-bottom:10px}@media(max-width:650px){.layout{grid-template-columns:1fr}.hero{min-height:165px}.stats{gap:4px}.pill{font-size:11px;padding:5px 8px}.app{padding:10px 10px 88px}.panel{padding:14px}.battle .avatar{width:85px;height:85px;font-size:42px}}
-</style>
+ .music-toggle{white-space:nowrap;border-color:#8c8059;background:linear-gradient(180deg,#4a4260,#282943);font-size:12px;padding:7px 10px}.music-toggle[aria-pressed="true"]{border-color:#79c9b5;color:#a6f0d7}</style>
 </head>
 <body><div class="app">
-<header class="top"><div class="brand">THE GUARDIAN<small>MONSTRUOS · LEYENDAS · DESTINO</small></div><div class="stats"><span class="pill" id="level">Nv. 1</span><span class="pill" id="gold">◈ 100</span><span class="pill" id="xp">XP 0/100</span></div></header>
+<header class="top"><div class="brand">THE GUARDIAN<small>MONSTRUOS · LEYENDAS · DESTINO</small></div><div class="stats"><span class="pill" id="level">Nv. 1</span><span class="pill" id="gold">◈ 100</span><span class="pill" id="xp">XP 0/100</span><button class="smallbtn music-toggle" id="musicToggle" aria-pressed="false">♫ Música: Activar</button></div></header>
 <section class="hero"><div><div class="eyebrow">Capítulo I · El despertar</div><h1>Los Sellos<br>Guardianes</h1><p>Un mundo antiguo. Siete cristales. Un vínculo que jamás debió despertar.</p></div></section>
 <div class="layout"><main>
 <section id="campaignView" class="panel hidden"><h2>Campaña · Niveles</h2><p class="muted">Los capítulos nuevos aparecen aquí cuando se publican. Conéctate para buscar novedades.</p><div id="campaignStatus" class="campaign-status">Comprobando contenido...</div><div id="campaignList" class="campaign-list"></div><div id="levelDetail" class="level-detail hidden"></div><button class="smallbtn" id="refreshLevels">↻ Buscar nuevos niveles</button></section>\n<section id="storyView" class="panel"><h2 id="chapterTitle">Día 1 — El bosque de las almas</h2><div class="story" id="storyText"></div><div id="storyChoices" class="choices"></div></section>
@@ -25,6 +25,85 @@
 </aside></div></div>
 <nav class="tabs"><button class="active" data-view="storyView">📖 Historia</button><button data-view="campaignView">🎮 Campaña</button><button data-view="mapView">🗺️ Mapa</button><button data-view="collectionView">🐲 Guardianes</button><button data-view="bagView">🎒 Mochila</button></nav><div id="toast" class="toast hidden"></div>
 <script>
+// Música original sintetizada dentro del juego: no descarga ni necesita archivos externos.
+const guardianMusic={ctx:null,master:null,timer:null,enabled:false,mode:'menu',bar:0};
+const musicToggle=el('musicToggle');
+function musicButton(){musicToggle.textContent=guardianMusic.enabled?'♫ Música: Activada':'♫ Música: Activar';musicToggle.setAttribute('aria-pressed',guardianMusic.enabled?'true':'false');}
+function musicTone(freq,start,duration,wave,volume,filterFreq){
+ const ctx=guardianMusic.ctx,osc=ctx.createOscillator(),gain=ctx.createGain(),filter=ctx.createBiquadFilter();
+ osc.type=wave||'sine';osc.frequency.setValueAtTime(freq,start);
+ filter.type='lowpass';filter.frequency.setValueAtTime(filterFreq||950,start);
+ gain.gain.setValueAtTime(.0001,start);gain.gain.linearRampToValueAtTime(volume,start+.55);
+ gain.gain.setValueAtTime(volume,start+Math.max(.6,duration-.9));gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
+ osc.connect(filter);filter.connect(gain);gain.connect(guardianMusic.master);
+ osc.start(start);osc.stop(start+duration+.05);
+}
+function musicKick(start,pitch,amount){
+ const ctx=guardianMusic.ctx,o=ctx.createOscillator(),g=ctx.createGain();
+ o.type='sine';o.frequency.setValueAtTime(pitch,start);o.frequency.exponentialRampToValueAtTime(38,start+.24);
+ g.gain.setValueAtTime(amount,start);g.gain.exponentialRampToValueAtTime(.0001,start+.34);
+ o.connect(g);g.connect(guardianMusic.master);o.start(start);o.stop(start+.36);
+}
+function musicBar(){
+ if(!guardianMusic.enabled||!guardianMusic.ctx)return;
+ const ctx=guardianMusic.ctx,mode=guardianMusic.mode,now=ctx.currentTime+.12;
+ const menuChords=[[50,53,57],[46,50,53],[41,45,48],[48,52,55],[50,53,57],[45,48,52],[46,50,53],[48,52,55]];
+ const battleChords=[[50,53,57],[46,50,53],[43,46,50],[45,49,52],[50,53,57],[41,45,48],[46,50,53],[45,49,52]];
+ const progression=mode==='battle'?battleChords:menuChords;
+ const chord=progression[guardianMusic.bar%progression.length];
+ const padVol=mode==='battle'?.021:.016;
+ chord.forEach((m,i)=>{const hz=440*Math.pow(2,(m-69)/12);musicTone(hz,now,7.7,i===1?'sine':'triangle',padVol,mode==='battle'?720:520);});
+ const scale=mode==='battle'?[62,65,69,70,74,77,81,82]:[62,65,67,69,72,74,77,81];
+ const melodyCount=mode==='battle'?5:3;
+ for(let i=0;i<melodyCount;i++){
+  const beat=i*(mode==='battle'?1.45:2.35)+.7+(Math.random()*.25);
+  const note=scale[Math.floor(Math.random()*scale.length)]+(guardianMusic.bar%4===3?12:0);
+  musicTone(440*Math.pow(2,(note-69)/12),now+beat,.95+Math.random()*.55,'sine',mode==='battle'?.012:.008,mode==='battle'?1250:850);
+ }
+ if(mode==='battle'){
+  for(let i=0;i<4;i++){musicKick(now+i*1.9,72,.035);if(i===1||i===3)musicTone(110,now+i*1.9+.9,.22,'sine',.012,180);}
+  musicTone(440*Math.pow(2,(chord[0]-81)/12),now,7.5,'sine',.018,260);
+ }
+ guardianMusic.bar++;
+ guardianMusic.timer=setTimeout(musicBar,7600);
+}
+function setMusicMode(mode){
+ if(guardianMusic.mode===mode)return;
+ guardianMusic.mode=mode;
+ if(!guardianMusic.enabled||!guardianMusic.ctx)return;
+ if(guardianMusic.timer)clearTimeout(guardianMusic.timer);
+ const now=guardianMusic.ctx.currentTime;
+ guardianMusic.master.gain.cancelScheduledValues(now);
+ guardianMusic.master.gain.setValueAtTime(Math.max(.0001,guardianMusic.master.gain.value),now);
+ guardianMusic.master.gain.linearRampToValueAtTime(.0001,now+.45);
+ setTimeout(()=>{if(!guardianMusic.enabled)return;const t=guardianMusic.ctx.currentTime;guardianMusic.master.gain.setValueAtTime(.0001,t);guardianMusic.master.gain.linearRampToValueAtTime(mode==='battle'?.72:.58,t+1.1);musicBar();},480);
+}
+async function toggleMusic(){
+ try{
+  if(!guardianMusic.ctx){
+   const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+   if(!AudioContextClass){toast('Este dispositivo no admite audio del juego.');return;}
+   guardianMusic.ctx=new AudioContextClass();
+   guardianMusic.master=guardianMusic.ctx.createGain();
+   guardianMusic.master.gain.value=.0001;
+   guardianMusic.master.connect(guardianMusic.ctx.destination);
+  }
+  if(guardianMusic.enabled){
+   guardianMusic.enabled=false;if(guardianMusic.timer)clearTimeout(guardianMusic.timer);
+   const t=guardianMusic.ctx.currentTime;guardianMusic.master.gain.cancelScheduledValues(t);guardianMusic.master.gain.setValueAtTime(guardianMusic.master.gain.value,t);guardianMusic.master.gain.linearRampToValueAtTime(.0001,t+.5);
+  }else{
+   await guardianMusic.ctx.resume();guardianMusic.enabled=true;
+   const activeBattle=!el('battleView').classList.contains('hidden');
+   guardianMusic.mode=activeBattle?'battle':'menu';guardianMusic.bar=0;
+   const t=guardianMusic.ctx.currentTime;guardianMusic.master.gain.cancelScheduledValues(t);guardianMusic.master.gain.setValueAtTime(.0001,t);guardianMusic.master.gain.linearRampToValueAtTime(guardianMusic.mode==='battle'?.72:.58,t+1.4);
+   musicBar();
+  }
+  localStorage.setItem('theguardian-music-enabled',guardianMusic.enabled?'1':'0');musicButton();
+ }catch(err){toast('No se pudo iniciar el audio en este dispositivo.');}
+}
+musicToggle.addEventListener('click',toggleMusic);
+musicButton();
+document.addEventListener('visibilitychange',()=>{if(!guardianMusic.ctx)return;if(document.hidden){if(guardianMusic.timer)clearTimeout(guardianMusic.timer);guardianMusic.ctx.suspend().catch(()=>{});}else if(guardianMusic.enabled){guardianMusic.ctx.resume().then(()=>musicBar()).catch(()=>{});}});
 const monsters=[{id:'zerath',name:'Zerath',type:'Oscuridad/Fuego',emoji:'🐉',hp:100,atk:35,def:25,desc:'El Guardián del Abismo. Su llama azul consume la energía oscura.'},{id:'thornwolf',name:'Lobo de espinas',type:'Naturaleza',emoji:'🐺',hp:80,atk:18,def:8,desc:'Rápido y territorial. Protege los senderos del bosque.'},{id:'mossling',name:'Musguito',type:'Naturaleza',emoji:'🌱',hp:55,atk:12,def:15,desc:'Pequeño guardián que se camufla entre las raíces.'},{id:'emberfox',name:'Zorro ígneo',type:'Fuego',emoji:'🦊',hp:70,atk:24,def:10,desc:'Corre dejando pequeñas llamas a su paso.'},{id:'aquafin',name:'Aqualuz',type:'Agua',emoji:'🐬',hp:90,atk:20,def:18,desc:'Espíritu acuático que cura a sus aliados.'},{id:'stonecub',name:'Rocoso',type:'Tierra',emoji:'🪨',hp:120,atk:16,def:30,desc:'Un pequeño coloso de piedra.'},{id:'voltkit',name:'Voltkit',type:'Rayo',emoji:'⚡',hp:65,atk:30,def:9,desc:'Una chispa viviente que ataca antes de ser vista.'},{id:'moonowl',name:'Búho lunar',type:'Luz',emoji:'🦉',hp:75,atk:22,def:17,desc:'Vigila las ruinas cuando cae la noche.'},{id:'frostfang',name:'Colmillo glacial',type:'Hielo',emoji:'🐻‍❄️',hp:110,atk:28,def:20,desc:'Bestia ancestral de las montañas.'},{id:'voidking',name:'Rey del Vacío',type:'Vacío',emoji:'👹',hp:260,atk:32,def:22,desc:'La sombra que amenaza con devorar los siete sellos.'}];
 const initial={level:1,xp:0,gold:100,hp:100,maxHp:100,potions:3,cards:2,chapter:0,step:0,collection:['zerath'],flags:{},currentZone:'forest'};
 let state=load();
@@ -44,7 +123,7 @@ function choose(a){if(a==='battle'){startBattle();return}if(a==='observe'){toast
 let battle=null;
 function startBattle(){battle={enemy:monsters[1],hp:80,max:80};showView('battleView');renderBattle();toast('¡Comienza el combate!')}
 function renderBattle(){if(!battle)return;el('enemyArt').textContent=battle.enemy.emoji;el('enemyName').textContent=battle.enemy.name;el('enemyHpText').textContent=Math.max(0,battle.hp)+'/'+battle.max+' PV';el('enemyHp').style.width=Math.max(0,battle.hp/battle.max*100)+'%';el('heroHpText').textContent=state.hp+'/'+state.maxHp+' PV';el('heroHp').style.width=state.hp/state.maxHp*100+'%';el('battleLog').textContent=battle.log||'El enemigo te observa. ¿Cuál será tu movimiento?'}
-function enemyTurn(){if(!battle)return;let dmg=Math.max(5,battle.enemy.atk-10);state.hp=Math.max(0,state.hp-dmg);battle.log=battle.enemy.name+' contraataca y causa '+dmg+' puntos de daño.';if(state.hp<=0){state.hp=50;battle.log+=' Zerath te protege y te lleva a un lugar seguro. Recuperas 50 PV.';state.gold=Math.max(0,state.gold-10);battle=null;toast('Has sido derrotado. Perdiste 10 monedas.')}renderStats();if(battle)renderBattle()}
+function enemyTurn(){if(!battle)return;let dmg=Math.max(5,battle.enemy.atk-10);state.hp=Math.max(0,state.hp-dmg);battle.log=battle.enemy.name+' contraataca y causa '+dmg+' puntos de daño.';if(state.hp<=0){state.hp=50;battle.log+=' Zerath te protege y te lleva a un lugar seguro. Recuperas 50 PV.';state.gold=Math.max(0,state.gold-10);battle=null;toast('Has sido derrotado. Perdiste 10 monedas.');showView('storyView')}renderStats();if(battle)renderBattle()}
 function winBattle(){state.xp+=45;state.gold+=25;state.cards+=1;state.flags.wolfDefeated=true;battle=null;levelUp();toast('¡Victoria! +45 XP · +25 monedas · +1 carta');state.step=1;saveSilent();showView('storyView');render()}
 el('attackBtn').onclick=()=>{if(!battle)return;let d=35+Math.floor(Math.random()*8);battle.hp=Math.max(0,battle.hp-d);battle.log='Zerath ataca con sus garras y causa '+d+' de daño.';if(!battle.hp){winBattle();return}enemyTurn()};
 el('skillBtn').onclick=()=>{if(!battle)return;let d=52+Math.floor(Math.random()*12);battle.hp=Math.max(0,battle.hp-d);battle.log='¡Llama abismal! Zerath envuelve al enemigo en fuego azul ('+d+' de daño).';if(!battle.hp){winBattle();return}enemyTurn()};
@@ -96,7 +175,7 @@ async function loadCampaign(){
 }
 el('refreshLevels').onclick=loadCampaign;
 function render(){renderStats();renderStory();renderCollection();renderMap();renderBag();renderBattle()}
-function showView(id){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));el(id).classList.remove('hidden');document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view===id))}
+function showView(id){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));el(id).classList.remove('hidden');document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));setMusicMode(id==='battleView'?'battle':'menu')}
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{showView(b.dataset.view);if(b.dataset.view==='campaignView')loadCampaign()});el('saveBtn').onclick=save;el('resetBtn').onclick=()=>{if(confirm('¿Borrar la partida guardada y empezar desde el principio?')){localStorage.removeItem('theguardian-save');state={...initial,collection:['zerath'],flags:{}};battle=null;render();showView('storyView');toast('Nueva partida iniciada.')}};render();loadCampaign();
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script></body></html>
