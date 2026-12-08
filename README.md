@@ -86,3 +86,8 @@ El juego consulta `levels/manifest.json` en GitHub al abrir la pestaña **Campa�
 4. Haz commit de ambos archivos en `main`. Cuando los jugadores tengan internet y actualicen el catálogo, el nivel aparecerá sin reinstalar la APK.
 
 Para anunciar contenido futuro, agrega una entrada con `"status": "development"` y `"file": null`. El juego la mostrará como **En desarrollo**. Los niveles disponibles se desbloquean en orden al completar el anterior.
+
+
+## Música sin conexión
+
+La banda sonora se genera dentro del propio juego con Web Audio API: no descarga MP3, no usa streaming y funciona sin internet. Incluye un ambiente suave y cambiante para menú/exploración y una composición más intensa para las batallas. Las notas, armonías y pequeños motivos varían durante la reproducción para evitar una repetición corta y evidente. El botón **♫ Música** permite activarla o silenciarla; por las restricciones de audio de Android y los navegadores, se inicia después de que el jugador la active.
