@@ -1,0 +1,13 @@
+{
+  "id": 3,
+  "title": "Las ruinas del primer sello",
+  "subtitle": "El fragmento azul",
+  "location": "Ruinas antiguas",
+  "story": "Tras cruzar el bosque, llegas a unas ruinas circulares. En el centro flota un fragmento de cristal azul. Las columnas están cubiertas de inscripciones sobre los siete guardianes.\\n\\nUna voz desconocida resuena entre las piedras: —Portador del Abismo... el Rey del Vacío ya conoce tu nombre.",
+  "objective": "Obtener el primer fragmento y descubrir el mensaje de las ruinas.",
+  "choices": [
+    "Tomar el fragmento",
+    "Examinar las inscripciones"
+  ],
+  "completion": "El primer sello ha despertado. Una figura encapuchada observa desde una torre lejana."
+}
