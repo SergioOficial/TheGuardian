@@ -39,6 +39,58 @@ jobs:
           License shown on Pixel-Deck: Free for Commercial Use.
           Attribution appreciated; do not redistribute the original pack unchanged.
           EOF
+      - name: Download CC0 pixel dragon icon
+        run: |
+          mkdir -p public/assets
+          curl --fail --location --retry 3 --connect-timeout 20 --max-time 60 "https://pixor.art/library/files/dragon/dragon.png" -o /tmp/pixor-dragon.png
+          python3 -m pip install --quiet Pillow
+          python3 - <<'PY'
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          src = Image.open("/tmp/pixor-dragon.png").convert("RGBA")
+          alpha = src.getchannel("A")
+          bbox = alpha.getbbox()
+          if not bbox:
+              raise SystemExit("The downloaded dragon icon is empty")
+          dragon = src.crop(bbox)
+          def contain(image, canvas_size, fraction):
+              target = int(canvas_size * fraction)
+              image.thumbnail((target, target), Image.Resampling.NEAREST)
+              canvas = Image.new("RGBA", (canvas_size, canvas_size), (0, 0, 0, 0))
+              canvas.alpha_composite(image, ((canvas_size-image.width)//2, (canvas_size-image.height)//2))
+              return canvas
+          # PWA icon: dark fantasy background with the pixel dragon centered.
+          pwa = Image.new("RGBA", (512, 512), "#101326")
+          pwa.alpha_composite(contain(dragon.copy(), 512, 0.76))
+          Path("public/assets/dragon-icon-512.png").parent.mkdir(parents=True, exist_ok=True)
+          pwa.save("public/assets/dragon-icon-512.png")
+          # Android legacy launcher icons and adaptive foregrounds.
+          res = Path("android/app/src/main/res")
+          densities = {"mdpi": (48,108), "hdpi": (72,162), "xhdpi": (96,216), "xxhdpi": (144,324), "xxxhdpi": (192,432)}
+          for density, (legacy, adaptive) in densities.items():
+              folder = res / f"mipmap-{density}"
+              folder.mkdir(parents=True, exist_ok=True)
+              bg = Image.new("RGBA", (legacy, legacy), "#101326")
+              bg.alpha_composite(contain(dragon.copy(), legacy, 0.76))
+              bg.save(folder / "ic_launcher.png")
+              bg.save(folder / "ic_launcher_round.png")
+              contain(dragon.copy(), adaptive, 0.62).save(folder / "ic_launcher_foreground.png")
+          values = res / "values"
+          values.mkdir(parents=True, exist_ok=True)
+          (values / "ic_launcher_background.xml").write_text(
+              '<?xml version="1.0" encoding="utf-8"?>\\n<resources><color name="ic_launcher_background">#101326</color></resources>\\n'
+          )
+          adaptive_dir = res / "mipmap-anydpi-v26"
+          adaptive_dir.mkdir(parents=True, exist_ok=True)
+          adaptive_xml = '''<?xml version="1.0" encoding="utf-8"?>
+          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+              <background android:drawable="@color/ic_launcher_background"/>
+              <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
+          </adaptive-icon>
+          '''
+          (adaptive_dir / "ic_launcher.xml").write_text(adaptive_xml)
+          (adaptive_dir / "ic_launcher_round.xml").write_text(adaptive_xml)
+          PY
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
