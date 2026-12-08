@@ -1,37 +1,526 @@
 {
-  "version": 1,
+  "version": 2,
+  "totalLevels": 65,
   "levels": [
     {
       "id": 1,
       "title": "Conoce al Guardián",
       "subtitle": "El despertar de Zerath",
-      "description": "Descubre la carta negra y conoce al Guardián del Abismo.",
-      "file": "levels/level-01.json",
+      "description": "Conocer a Zerath y aceptar el vínculo.",
+      "file": "levels/campaign.json",
       "status": "available"
     },
     {
       "id": 2,
       "title": "El bosque de las almas",
       "subtitle": "El Lobo de espinas",
-      "description": "Atraviesa el bosque y decide qué hacer con su guardián salvaje.",
-      "file": "levels/level-02.json",
+      "description": "Enfrentar al Lobo de espinas y decidir si merece tu confianza.",
+      "file": "levels/campaign.json",
       "status": "available"
     },
     {
       "id": 3,
       "title": "Las ruinas del primer sello",
       "subtitle": "El fragmento azul",
-      "description": "Encuentra el primer cristal y descubre quién amenaza los siete sellos.",
-      "file": "levels/level-03.json",
+      "description": "Obtener el primer fragmento y descubrir el mensaje de las ruinas.",
+      "file": "levels/campaign.json",
       "status": "available"
     },
     {
       "id": 4,
-      "title": "La torre derruida",
-      "subtitle": "Próximo capítulo",
-      "description": "La siguiente aventura está siendo preparada.",
-      "file": null,
-      "status": "development"
+      "title": "La prueba de Bosque de las almas",
+      "subtitle": "la raíz que late · etapa 4",
+      "description": "Superar la etapa 4 de Bosque de las almas, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 5,
+      "title": "El sello de Bosque de las almas",
+      "subtitle": "la raíz que late · etapa 5",
+      "description": "Superar la etapa 5 de Bosque de las almas, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 6,
+      "title": "La senda de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 1",
+      "description": "Superar la etapa 1 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 7,
+      "title": "El encuentro de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 2",
+      "description": "Superar la etapa 2 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 8,
+      "title": "El secreto de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 3",
+      "description": "Superar la etapa 3 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 9,
+      "title": "La prueba de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 4",
+      "description": "Superar la etapa 4 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 10,
+      "title": "El sello de Ruinas del primer sello",
+      "subtitle": "el eco de piedra · etapa 5",
+      "description": "Superar la etapa 5 de Ruinas del primer sello, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 11,
+      "title": "La senda de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 1",
+      "description": "Superar la etapa 1 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 12,
+      "title": "El encuentro de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 2",
+      "description": "Superar la etapa 2 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 13,
+      "title": "El secreto de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 3",
+      "description": "Superar la etapa 3 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 14,
+      "title": "La prueba de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 4",
+      "description": "Superar la etapa 4 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 15,
+      "title": "El sello de Lago de Aqualuz",
+      "subtitle": "la corriente dormida · etapa 5",
+      "description": "Superar la etapa 5 de Lago de Aqualuz, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 16,
+      "title": "La senda de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 1",
+      "description": "Superar la etapa 1 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 17,
+      "title": "El encuentro de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 2",
+      "description": "Superar la etapa 2 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 18,
+      "title": "El secreto de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 3",
+      "description": "Superar la etapa 3 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 19,
+      "title": "La prueba de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 4",
+      "description": "Superar la etapa 4 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 20,
+      "title": "El sello de Cumbres del norte",
+      "subtitle": "el corazón de escarcha · etapa 5",
+      "description": "Superar la etapa 5 de Cumbres del norte, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 21,
+      "title": "La senda de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 1",
+      "description": "Superar la etapa 1 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 22,
+      "title": "El encuentro de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 2",
+      "description": "Superar la etapa 2 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 23,
+      "title": "El secreto de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 3",
+      "description": "Superar la etapa 3 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 24,
+      "title": "La prueba de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 4",
+      "description": "Superar la etapa 4 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 25,
+      "title": "El sello de Desierto de cristal",
+      "subtitle": "el espejismo rojo · etapa 5",
+      "description": "Superar la etapa 5 de Desierto de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 26,
+      "title": "La senda de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 1",
+      "description": "Superar la etapa 1 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 27,
+      "title": "El encuentro de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 2",
+      "description": "Superar la etapa 2 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 28,
+      "title": "El secreto de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 3",
+      "description": "Superar la etapa 3 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 29,
+      "title": "La prueba de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 4",
+      "description": "Superar la etapa 4 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 30,
+      "title": "El sello de Ciudad sumergida",
+      "subtitle": "las campanas del fondo · etapa 5",
+      "description": "Superar la etapa 5 de Ciudad sumergida, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 31,
+      "title": "La senda de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 1",
+      "description": "Superar la etapa 1 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 32,
+      "title": "El encuentro de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 2",
+      "description": "Superar la etapa 2 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 33,
+      "title": "El secreto de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 3",
+      "description": "Superar la etapa 3 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 34,
+      "title": "La prueba de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 4",
+      "description": "Superar la etapa 4 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 35,
+      "title": "El sello de Volcán carmesí",
+      "subtitle": "la fragua de fuego · etapa 5",
+      "description": "Superar la etapa 5 de Volcán carmesí, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 36,
+      "title": "La senda de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 1",
+      "description": "Superar la etapa 1 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 37,
+      "title": "El encuentro de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 2",
+      "description": "Superar la etapa 2 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 38,
+      "title": "El secreto de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 3",
+      "description": "Superar la etapa 3 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 39,
+      "title": "La prueba de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 4",
+      "description": "Superar la etapa 4 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 40,
+      "title": "El sello de Pantano de los susurros",
+      "subtitle": "la niebla que recuerda · etapa 5",
+      "description": "Superar la etapa 5 de Pantano de los susurros, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 41,
+      "title": "La senda de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 1",
+      "description": "Superar la etapa 1 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 42,
+      "title": "El encuentro de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 2",
+      "description": "Superar la etapa 2 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 43,
+      "title": "El secreto de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 3",
+      "description": "Superar la etapa 3 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 44,
+      "title": "La prueba de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 4",
+      "description": "Superar la etapa 4 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 45,
+      "title": "El sello de Bosque de cristal",
+      "subtitle": "el reflejo perdido · etapa 5",
+      "description": "Superar la etapa 5 de Bosque de cristal, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 46,
+      "title": "La senda de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 1",
+      "description": "Superar la etapa 1 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 47,
+      "title": "El encuentro de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 2",
+      "description": "Superar la etapa 2 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 48,
+      "title": "El secreto de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 3",
+      "description": "Superar la etapa 3 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 49,
+      "title": "La prueba de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 4",
+      "description": "Superar la etapa 4 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 50,
+      "title": "El sello de Fortaleza celeste",
+      "subtitle": "el puente de las nubes · etapa 5",
+      "description": "Superar la etapa 5 de Fortaleza celeste, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 51,
+      "title": "La senda de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 1",
+      "description": "Superar la etapa 1 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 52,
+      "title": "El encuentro de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 2",
+      "description": "Superar la etapa 2 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 53,
+      "title": "El secreto de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 3",
+      "description": "Superar la etapa 3 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 54,
+      "title": "La prueba de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 4",
+      "description": "Superar la etapa 4 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 55,
+      "title": "El sello de Reino de las sombras",
+      "subtitle": "la puerta sin luz · etapa 5",
+      "description": "Superar la etapa 5 de Reino de las sombras, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 56,
+      "title": "La senda de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 1",
+      "description": "Superar la etapa 1 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 57,
+      "title": "El encuentro de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 2",
+      "description": "Superar la etapa 2 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 58,
+      "title": "El secreto de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 3",
+      "description": "Superar la etapa 3 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 59,
+      "title": "La prueba de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 4",
+      "description": "Superar la etapa 4 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 60,
+      "title": "El sello de Santuarios antiguos",
+      "subtitle": "la última prueba · etapa 5",
+      "description": "Superar la etapa 5 de Santuarios antiguos, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 61,
+      "title": "La senda de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 1",
+      "description": "Superar la etapa 1 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 62,
+      "title": "El encuentro de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 2",
+      "description": "Superar la etapa 2 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 63,
+      "title": "El secreto de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 3",
+      "description": "Superar la etapa 3 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 64,
+      "title": "La prueba de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 4",
+      "description": "Superar la etapa 4 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
+    },
+    {
+      "id": 65,
+      "title": "El sello de Abismo del Vacío",
+      "subtitle": "el último sello · etapa 5",
+      "description": "Superar la etapa 5 de Abismo del Vacío, proteger el vínculo con Zerath y avanzar hacia el siguiente fragmento.",
+      "file": "levels/campaign.json",
+      "status": "available"
     }
   ]
 }
