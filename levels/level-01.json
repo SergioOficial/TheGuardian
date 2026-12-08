@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "title": "Conoce al Guardián",
+  "subtitle": "El despertar de Zerath",
+  "location": "Santuario olvidado",
+  "story": "La lluvia golpea las piedras de un santuario abandonado. Sergio encuentra una carta negra cubierta de símbolos dorados. Cuando la toca, el suelo tiembla y una llamarada azul ilumina la cámara.\\n\\nDe la carta emerge Zerath, un dragón oscuro de cuernos dorados.\\n\\n—He esperado mucho tiempo, portador. Soy Zerath, el Guardián del Abismo. Tu mundo está en peligro: siete sellos mantienen encerrado al Rey del Vacío.",
+  "objective": "Conocer a Zerath y aceptar el vínculo.",
+  "choices": [
+    "Acercarme a Zerath",
+    "Escuchar lo que tiene que decir"
+  ],
+  "completion": "Zerath reconoce tu valor. ¡Tu aventura acaba de comenzar!"
+}
