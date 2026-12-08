@@ -12,6 +12,7 @@ on:
       - 'manifest.webmanifest'
       - 'sw.js'
       - '.github/workflows/android-apk.yml'
+      - '.github/workflows/release.yml'
 
 permissions:
   contents: read
