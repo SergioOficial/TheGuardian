@@ -15,4 +15,5 @@ Descarga directa para Android.
 - **Creación del proyecto:** SergioOficial.
 - **Historia y universo:** The Guardian — Monstruos Guardianes.
 - **Personajes y universo:** The Guardian — Monstruos Guardianes.
+- **Icono de dragón pixel art:** Pixor, biblioteca gratuita de criaturas, licencia CC0. [Ver recurso](https://pixor.art/es/library/creatures/dragon/).
 - **Sprites de monstruos:** 64 Tiny Pixelart Monsters, por JedimeisterX (Pixel-Deck). Se usan 10 sprites seleccionados bajo la licencia Free for Commercial Use. [Ver recurso](https://pixel-deck.com/game-assets/64-tiny-pixelart-monsters-haQkQ3tCu_YFlh).
