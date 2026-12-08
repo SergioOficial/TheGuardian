@@ -97,6 +97,6 @@ async function loadCampaign(){
 el('refreshLevels').onclick=loadCampaign;
 function render(){renderStats();renderStory();renderCollection();renderMap();renderBag();renderBattle()}
 function showView(id){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));el(id).classList.remove('hidden');document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.view===id))}
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{showView(b.dataset.view);if(b.dataset.view==='campaignView')loadCampaign()});el('saveBtn').onclick=save;el('resetBtn').onclick=()=>{if(confirm('¿Borrar la partida guardada y empezar desde el principio?')){localStorage.removeItem('theguardian-save');state={...initial,collection:['zerath'],flags:{}};battle=null;render();showView('storyView');toast('Nueva partida iniciada.')}};render();
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{showView(b.dataset.view);if(b.dataset.view==='campaignView')loadCampaign()});el('saveBtn').onclick=save;el('resetBtn').onclick=()=>{if(confirm('¿Borrar la partida guardada y empezar desde el principio?')){localStorage.removeItem('theguardian-save');state={...initial,collection:['zerath'],flags:{}};battle=null;render();showView('storyView');toast('Nueva partida iniciada.')}};render();loadCampaign();
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script></body></html>
