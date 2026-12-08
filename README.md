@@ -6,13 +6,12 @@ Explora lugares misteriosos, descubre criaturas, toma decisiones y enfréntate a
 
 ## Descargar
 
-[![Descargar APK](https://img.shields.io/badge/DESCARGAR-APK-6f42c1?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SergioOficial/TheGuardian/actions/workflows/android-apk.yml)
+[![Descargar APK](https://img.shields.io/badge/DESCARGAR-APK-6f42c1?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SergioOficial/TheGuardian/releases/latest/download/app-debug.apk)
 
-Entra en la última compilación completada correctamente y descarga el archivo **APK** de la sección *Artifacts*.
+Descarga directa para Android.
 
 ## Créditos
 
 - **Creación del proyecto:** SergioOficial.
 - **Historia y universo:** The Guardian — Monstruos Guardianes.
 - **Personajes y criaturas:** creación original del proyecto.
-
