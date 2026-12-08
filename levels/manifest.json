@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": 1,
+      "title": "Conoce al Guardián",
+      "subtitle": "El despertar de Zerath",
+      "description": "Descubre la carta negra y conoce al Guardián del Abismo.",
+      "file": "levels/level-01.json",
+      "status": "available"
+    },
+    {
+      "id": 2,
+      "title": "El bosque de las almas",
+      "subtitle": "El Lobo de espinas",
+      "description": "Atraviesa el bosque y decide qué hacer con su guardián salvaje.",
+      "file": "levels/level-02.json",
+      "status": "available"
+    },
+    {
+      "id": 3,
+      "title": "Las ruinas del primer sello",
+      "subtitle": "El fragmento azul",
+      "description": "Encuentra el primer cristal y descubre quién amenaza los siete sellos.",
+      "file": "levels/level-03.json",
+      "status": "available"
+    },
+    {
+      "id": 4,
+      "title": "La torre derruida",
+      "subtitle": "Próximo capítulo",
+      "description": "La siguiente aventura está siendo preparada.",
+      "file": null,
+      "status": "development"
+    }
+  ]
+}
