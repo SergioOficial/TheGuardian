@@ -83,6 +83,19 @@ jobs:
       - name: Apply dragon launcher icon to Android
         run: |
           python3 - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          src = Image.open("/tmp/pixor-dragon.png").convert("RGBA")
+          bbox = src.getchannel("A").getbbox()
+          if not bbox:
+              raise SystemExit("The downloaded dragon icon is empty")
+          dragon = src.crop(bbox)
+          def contain(image, canvas_size, fraction):
+              target = int(canvas_size * fraction)
+              image.thumbnail((target, target), Image.Resampling.NEAREST)
+              canvas = Image.new("RGBA", (canvas_size, canvas_size), (0, 0, 0, 0))
+              canvas.alpha_composite(image, ((canvas_size-image.width)//2, (canvas_size-image.height)//2))
+              return canvas
           # Android legacy launcher icons and adaptive foregrounds.
           res = Path("android/app/src/main/res")
           densities = {"mdpi": (48,108), "hdpi": (72,162), "xhdpi": (96,216), "xxhdpi": (144,324), "xxxhdpi": (192,432)}
