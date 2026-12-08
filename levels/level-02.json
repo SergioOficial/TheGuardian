@@ -1,0 +1,13 @@
+{
+  "id": 2,
+  "title": "El bosque de las almas",
+  "subtitle": "El Lobo de espinas",
+  "location": "Bosque de las almas",
+  "story": "Zerath guía a Sergio hasta un bosque donde las hojas brillan con luz azul. Entre los árboles aparece un Lobo de espinas, con los ojos encendidos en rojo.\\n\\n—No está atacando por maldad —advierte Zerath—. Protege algo que hay más adelante.",
+  "objective": "Enfrentar al Lobo de espinas y decidir si merece tu confianza.",
+  "choices": [
+    "Enfrentar al Lobo de espinas",
+    "Observarlo antes de actuar"
+  ],
+  "completion": "El bosque reconoce tu presencia. Un sendero antiguo se abre entre las raíces."
+}
