@@ -1,0 +1,10 @@
+{
+  "name": "The Guardian - Monstruos Guardianes",
+  "short_name": "The Guardian",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0e1b",
+  "theme_color": "#101326",
+  "lang": "es",
+  "description": "Aventura RPG de monstruos guardianes."
+}
