@@ -1,19 +1,44 @@
-# The Guardian — Monstruos Guardianes
+# 🐉 The Guardian — Monstruos Guardianes
 
-**The Guardian** es una aventura RPG de fantasía en la que acompañas a Sergio y a Zerath, el Guardián del Abismo, en una misión para encontrar los siete Sellos Guardianes y detener el despertar del Rey del Vacío.
+**Una aventura RPG de fantasía, exploración y combates por turnos.**
 
-Explora lugares misteriosos, descubre criaturas, toma decisiones y enfréntate a enemigos en combates por turnos. Incluye una campaña de 65 niveles, guardianes ilustrados con sprites pixel art y música ambiental y de combate que funciona sin conexión. La campaña se descarga una vez y queda guardada en el dispositivo.
+<p align="center">
+  <a href="https://github.com/SergioOficial/TheGuardian/releases/latest/download/app-debug.apk">
+    <img src="https://img.shields.io/badge/⬇️_DESCARGAR-THE_GUARDIAN-6f42c1?style=for-the-badge&logo=android&logoColor=white" alt="Descargar The Guardian">
+  </a>
+</p>
 
-## Descargar
+<p align="center">**Versión:** 1.0.0 · **Tamaño:** 3,88 MB · **Plataforma:** Android</p>
 
-[![Descargar APK](https://img.shields.io/badge/DESCARGAR-APK-6f42c1?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SergioOficial/TheGuardian/releases/latest/download/app-debug.apk)
+Acompaña a Sergio y a Zerath, el Guardián del Abismo, en una misión para encontrar los siete Sellos Guardianes y detener el despertar del Rey del Vacío.
 
-Descarga directa para Android.
+## ⚔️ ¿Qué puedes hacer?
 
-## Créditos
+- Explorar una campaña de 65 niveles.
+- Descubrir criaturas y guardianes ilustrados en pixel art.
+- Enfrentarte a enemigos en combates por turnos.
+- Avanzar por una historia de fantasía.
+- Escuchar música ambiental y de combate sin conexión.
+- Descargar la campaña una vez y conservarla en el dispositivo.
 
-- **Creación del proyecto:** SergioOficial.
-- **Historia y universo:** The Guardian — Monstruos Guardianes.
-- **Personajes y universo:** The Guardian — Monstruos Guardianes.
-- **Icono de dragón pixel art:** Pixor, biblioteca gratuita de criaturas, licencia CC0. [Ver recurso](https://pixor.art/es/library/creatures/dragon/).
-- **Sprites de monstruos:** 64 Tiny Pixelart Monsters, por JedimeisterX (Pixel-Deck). Se usan 10 sprites seleccionados bajo la licencia Free for Commercial Use. [Ver recurso](https://pixel-deck.com/game-assets/64-tiny-pixelart-monsters-haQkQ3tCu_YFlh).
+## 📲 Descargar e instalar
+
+1. Pulsa **DESCARGAR THE GUARDIAN**.
+2. Abre el archivo `app-debug.apk`.
+3. Permite la instalación desde esa fuente si Android lo solicita.
+4. Pulsa **Instalar** y comienza la aventura.
+
+## ℹ️ Información
+
+| Dato | Detalle |
+|---|---|
+| Versión | 1.0.0 |
+| Plataforma | Android |
+| Tamaño | 3,88 MB |
+| Género | RPG de fantasía |
+| Campaña | 65 niveles |
+| Música | Incluida |
+
+[Ver otras versiones](https://github.com/SergioOficial/TheGuardian/releases)
+
+Los recursos gráficos de terceros conservan sus atribuciones y licencias originales.
